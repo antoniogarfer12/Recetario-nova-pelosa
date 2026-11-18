@@ -267,5 +267,35 @@
     ],
     "notes": "",
     "updated": 1791588967927
+  },
+  {
+    "id": "mwlsw1uif5yk",
+    "fav": false,
+    "name": "Ñoquis con salsa de calabaza",
+    "cat": "Comidas",
+    "author": "María",
+    "time": 40,
+    "serv": 2,
+    "ing": [
+      "300g calabaza",
+      "1 cebolla / 1 puerro",
+      "1 lata leche de coco",
+      "1 tira de panceta",
+      "1 vaso de caldo de pollo (opcional)",
+      "Cúrcuma",
+      "Jengibre",
+      "Pimienta",
+      "1 bolsa de ñoquis"
+    ],
+    "steps": [
+      "Cortar la panceta en dados pequeños y saltearla en la sartén hasta tostarla",
+      "Retirar la panceta y en la grasa, sofreír el puerro y la calabaza hasta que estén bien tostados (si ves que se pega échale un poco de agua o el caldo)",
+      "Cuando esté bien tostado, añade la cúrcuma y el jengibre al gusto y tuéstalo 1 par de minutos",
+      "Añade la leche de coco y espera a que reduzca un poco (cuidado que no se quede muy pastoso)",
+      "Bátelo todo, devuélvelo a la sartén y añade la panceta y un poco de parmesano",
+      "Cuece los ñoquis y échalos en la salsa"
+    ],
+    "notes": "",
+    "updated": 1794986959194
   }
 ]
