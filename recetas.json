@@ -297,5 +297,32 @@
     ],
     "notes": "",
     "updated": 1794986959194
+  },
+  {
+    "id": "mx4qknk37vie",
+    "fav": false,
+    "name": "Muslos de pollo con naranja y limón",
+    "cat": "Comidas",
+    "author": "María",
+    "time": 40,
+    "serv": 2,
+    "ing": [
+      "8 jamoncitos de pollo",
+      "1 naranja",
+      "1 limón",
+      "Aceite",
+      "Hierbas provenzales",
+      "Sal",
+      "Pimienta"
+    ],
+    "steps": [
+      "Mezclar en un cuenco el zumo de medio limón, el zumo de media naranja (echar más o menos zumo al gusto), un chorro de aceite, sal, pimienta y hierbas provenzales.",
+      "Untar bien el pollo con la salsa y reservar algo menos de la mitad para después.",
+      "Poner en la bandeja de horno el pollo con la salsa y cortar el resto de limón y naranja para ponerle por encima de los muslos.",
+      "Meter en el horno 20’ a 200 grados y, cuando termine, dar la vuelta a los muslos y echar por encima el resto de salsa.",
+      "Dejamos en el horno 5 minutos más a la misma temperatura."
+    ],
+    "notes": "Si tienes tiempo, haz la mezcla y guárdala junto con el pollo en unas tupper, que cubra lo máximo posible los muslos. Puedes ir dándole la vuelta. \nSi los puedes macerar, echa un chorro (medio vaso) de leche a la mezcla.",
+    "updated": 1796131925571
   }
 ]
